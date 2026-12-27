@@ -2,7 +2,7 @@
 
 Un son à écouter au casque et un rond à suivre pour respirer.
 
-**Essayer : https://rudolfkeller81-cloud.github.io/onde/**
+**Essayer : https://kellerrudolf.github.io/onde/**
 
 ![Onde pendant une séance : un grand rond blanc et le mot « Inspire »](capture.png)
 
